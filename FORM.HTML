@@ -12,19 +12,32 @@
                 <label for="name">Name:</label>
                 <input type="text" id="name" name="name" required><br><br>
                 <label for="AGE">AGE:   </label>
-                <input type="number"><br>
+                <input type="number" required><br>
                 <br>
                 <label for="email">Email:</label>
                 <input type="email" id="email" name="email" required><br><br>
                 <label for="message">Message:</label><br>
-                <textarea id="message" name="message" rows="4" cols="50" required></textarea><br><br>
+                <textarea id="message" name="message" rows="4" cols="50" ></textarea><br><br>
                 <label for="PASSWORD">PASSWORD:</label>
                 <input type="password" name="password"><br><br>
                 <label for="MALE">MALE</label>
-                <input type="radio">
+                <input type="radio" name ="gender" id="MALE" value="Male">
                 <label for="FEMALE">FEMALE</label>
-                <input type="radio"><br>,
+                <input type="radio" name="Gender" id="Female" value="Female">
+                 <h3> Country Name</h3>
+                <select name="country" id="country">
+                    <option value="">--Please choose an option--</option>
+                    <option value="india">India</option>
+                    <option value="usa">USA</option><br>
+                    <option value="uk">UK</option>
+                    <option value="canada">Canada</option>
+                    <h2>Subject choice</h2>
+
+
+                                <br>
                 <br>
+                
+                
                 <input type="Submit" value="Submit">
                 
             </form>

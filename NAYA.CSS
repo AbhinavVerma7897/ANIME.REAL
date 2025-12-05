@@ -1,0 +1,39 @@
+*{background-color: rgb(172, 142, 13);}
+h1{
+    background-color: rgb(230, 76, 76);
+}
+h2{
+    background-color: rgb(202, 199, 38);
+}
+h2{
+   
+     font-family: "Georgia", serif; /* Example font family */
+  font-style: italic;
+}
+
+
+    .container{
+        background-color: rgb(74, 192, 166);
+    display: flex;
+    justify-content: space-around;
+    height: 1000px;
+    align-content: stretch;
+    gap:10px;
+}
+.box1{
+    width: 400px;
+    height: 550px;
+    background-color: rgb(212, 79, 18);
+    text-align:center;
+}
+.box2{
+    width: 400px;
+    height: 550px;
+    background-color: red;
+    text-align:center;
+}
+.box3{
+    width: 400px;
+    height: 550px;
+    background-color: green;
+}
